@@ -1,0 +1,4 @@
+google-adk
+pypdf
+python-telegram-bot
+python-dotenv
